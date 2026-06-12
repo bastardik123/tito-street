@@ -1,0 +1,83 @@
+:root{--ink:#252323;--paper:#f7f3e9;--orange:#ff4912;--yellow:#ffc423;--line:#252323}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}.noise{position:fixed;inset:0;pointer-events:none;opacity:.045;z-index:20;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E")}.header{position:absolute;z-index:10;top:0;left:0;width:100%;height:92px;padding:0 5vw;display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #25232333}.logo{color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:11px;font:18px "Russo One";text-transform:uppercase}.logo img{width:58px;height:58px}.nav{display:flex;gap:32px}.nav a,.text-link{color:var(--ink);text-decoration:none;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.08em}.pill{background:var(--ink);color:var(--paper);text-decoration:none;text-transform:uppercase;font-weight:800;font-size:12px;letter-spacing:.06em;border:2px solid var(--ink);border-radius:999px;padding:18px 25px;display:inline-flex;gap:20px;align-items:center;transition:.25s}.pill:hover{transform:translateY(-3px);background:var(--orange);box-shadow:5px 5px 0 var(--yellow)}.pill-small{padding:12px 19px;font-size:11px}.hero{height:min(870px,100svh);min-height:720px;position:relative;overflow:hidden;background:var(--yellow)}.hero-art{position:absolute;right:0;top:0;width:52%;height:100%;background:url("assets/hero-food.png") 61% center/cover no-repeat;filter:saturate(.85) contrast(1.05);transform:scale(1.03)}.hero-shade{position:absolute;right:0;top:0;width:52%;height:100%;background:linear-gradient(90deg,var(--yellow),transparent 30%),linear-gradient(0deg,#ff491299,transparent 45%);mix-blend-mode:multiply}.brand-rings{position:absolute;width:72vw;height:72vw;left:-27vw;bottom:-38vw;border-radius:50%;background:repeating-radial-gradient(circle,var(--yellow) 0 17px,var(--orange) 18px 36px);display:grid;place-items:center;opacity:.42}.brand-rings img{width:27%;background:var(--paper);border-radius:50%;padding:1%}.hero-copy{position:relative;z-index:2;padding:180px 5vw 100px;max-width:760px}.eyebrow{display:flex;gap:10px;align-items:center;text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:800}.eyebrow span{display:block;width:28px;height:4px;background:var(--orange)}h1,h2{font-family:"Russo One",sans-serif;text-transform:uppercase;line-height:.93;letter-spacing:-.045em;margin:28px 0}h1{font-size:clamp(58px,7.7vw,118px);max-width:800px}h1 em,h2 i{color:var(--orange);font-style:normal}.hero-lead{font-size:16px;line-height:1.7;max-width:500px}.hero-actions{margin-top:38px;display:flex;align-items:center;gap:28px}.ticker{height:48px;position:absolute;z-index:3;bottom:0;left:-2%;width:104%;background:var(--orange);color:var(--ink);border-block:2px solid var(--ink);display:flex;overflow:hidden;transform:rotate(-1deg);font-family:"Russo One";font-size:16px;align-items:center;white-space:nowrap}.ticker div{animation:scroll 20s linear infinite}@keyframes scroll{to{transform:translateX(-100%)}}.section{background:var(--paper);color:var(--ink);padding:120px 5vw}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:58px}.eyebrow.dark{color:#555}.section h2,.vibe h2{font-size:clamp(50px,6vw,92px);margin-bottom:0}.section-note{max-width:360px;line-height:1.7;color:#555}.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.menu-card{min-height:390px;padding:22px;border:2px solid var(--ink);display:flex;flex-direction:column;justify-content:space-between;color:var(--ink);position:relative;transition:.3s}.menu-card:hover{transform:translateY(-9px) rotate(-1deg);box-shadow:8px 8px 0 var(--ink)}.menu-card .num,.menu-card .tag{font-weight:800;font-size:11px}.menu-card .tag{position:absolute;right:20px;border:2px solid var(--ink);padding:6px 10px;border-radius:99px}.menu-card h3{font:35px/1 "Russo One";text-transform:uppercase;margin:0 0 14px}.menu-card p{font-size:13px;line-height:1.6}.menu-card b{font:48px/1 "Russo One";opacity:.23}.pink{background:var(--orange)}.lime{background:var(--yellow)}.blue{background:#f2a461}.cream{background:#e8dfce}.full-menu{margin-top:12px;border:2px solid var(--ink);padding:24px 28px;color:var(--ink);display:flex;justify-content:space-between;text-decoration:none;text-transform:uppercase;font-weight:800;transition:.25s}.full-menu:hover{background:var(--ink);color:var(--paper)}.full-menu strong{font-size:25px}.vibe{padding:120px 5vw;display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:20px;align-items:center;min-height:700px;color:var(--ink);background-color:var(--yellow);background-image:repeating-radial-gradient(circle at 100% 100%,transparent 0 19px,var(--orange) 20px 38px);background-size:68% 110%;background-repeat:no-repeat}.vibe-copy{padding:40px 5vw 40px 0;background:var(--yellow)}.vibe-copy p:not(.eyebrow){line-height:1.75;max-width:500px;margin:30px 0}.pink-pill{background:var(--orange);color:var(--ink)}.pink-pill:hover{box-shadow:5px 5px 0 var(--paper)}.poster{aspect-ratio:3/4;border:3px solid var(--ink);padding:25px;display:flex;flex-direction:column;justify-content:space-between;text-transform:uppercase;box-shadow:10px 10px 0 var(--ink)}.poster span,.poster small{font-weight:800;letter-spacing:.15em}.poster b{font:clamp(40px,4vw,65px)/.9 "Russo One";transform:rotate(-4deg)}.poster img{width:72%;margin:auto}.poster-one{background:var(--paper);transform:rotate(4deg)}.poster-two{background:var(--orange);transform:rotate(-4deg) translateY(45px)}.contacts{padding-bottom:90px}.contact-title{margin-bottom:55px}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink);border-left:2px solid var(--ink)}.contact-card{min-height:300px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:28px;color:var(--ink);text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}.contact-card:hover{background:var(--yellow)}.contact-card.call:hover{background:var(--orange)}.contact-card small,.contact-card span{text-transform:uppercase;font-weight:800;font-size:10px;letter-spacing:.12em}.contact-card strong{font:clamp(26px,3vw,48px)/1.08 "Russo One";text-transform:uppercase}footer{padding:35px 5vw;background:var(--orange);border-top:2px solid var(--ink);display:flex;align-items:center;justify-content:space-between;color:var(--ink);font-size:11px;text-transform:uppercase;font-weight:800;letter-spacing:.08em}footer a{color:var(--ink);text-decoration:none}.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:900px){.nav{display:none}.header{height:76px}.hero{min-height:790px}.hero-art,.hero-shade{width:100%;height:43%;top:auto;bottom:0}.hero-shade{background:linear-gradient(0deg,#ff491288,transparent),linear-gradient(180deg,var(--yellow),transparent 40%)}.hero-copy{padding-top:135px}.brand-rings{width:100vw;height:100vw;left:-45vw;bottom:-45vw}.menu-grid{grid-template-columns:1fr 1fr}.vibe{grid-template-columns:1fr 1fr;background-size:100% 70%}.vibe-copy{grid-column:1/-1;margin-bottom:30px}.contact-grid{grid-template-columns:1fr}.contact-card{min-height:220px}.section-head{display:block}.section-note{margin-top:30px}footer{gap:20px;flex-wrap:wrap}}
+@media(max-width:560px){.logo strong,.pill-small{display:none}.logo img{width:52px;height:52px}.hero-copy{padding:120px 20px 90px}.hero-copy h1{font-size:51px}.hero-lead{font-size:14px;max-width:92%}.hero-actions{align-items:flex-start;flex-direction:column;gap:22px}.section,.vibe{padding:85px 20px}.section h2,.vibe h2{font-size:46px}.menu-grid{grid-template-columns:1fr}.menu-card{min-height:320px}.vibe{display:block}.vibe-copy{padding-right:0}.poster{margin-top:35px}.poster-two{transform:rotate(-4deg);margin-top:55px}.contact-card strong{font-size:34px}footer{padding:30px 20px}.header{padding:0 20px}}
+
+/* Type and mobile layout corrections */
+h1,h2{letter-spacing:-.012em;overflow-wrap:normal;word-break:normal}
+.poster{overflow:hidden}
+.poster b{letter-spacing:-.015em;max-width:100%}
+.poster-one b{font-size:clamp(34px,3.5vw,56px)}
+
+@media(max-width:900px){
+  .hero{min-height:760px}
+  .hero-copy{padding-bottom:150px}
+  .hero-actions{margin-top:25px;gap:22px}
+  .hero-art,.hero-shade{height:38%}
+  .brand-rings{opacity:.2}
+  .vibe{background-image:none}
+  .poster{overflow:visible}
+  .poster-one{transform:rotate(1deg) scale(.92);transform-origin:center}
+  .poster-one b{font-size:clamp(30px,5.5vw,48px);line-height:1;transform:none}
+  .poster-one small{line-height:1.35}
+  .poster-two{transform:rotate(-2deg) scale(.92);transform-origin:center}
+}
+
+@media(max-width:560px){
+  .hero{min-height:900px}
+  .hero-copy{padding:120px 20px 300px}
+  .hero-copy h1{font-size:48px;line-height:1}
+  .hero-lead{line-height:1.6}
+  .hero-actions{gap:18px;margin-top:28px}
+  .brand-rings{display:none}
+  .hero-art,.hero-shade{height:31%}
+  .ticker{height:42px;font-size:13px}
+  .vibe{background:var(--yellow);overflow:hidden}
+  .vibe-copy{padding:0}
+  .vibe h2{font-size:43px;line-height:1.02}
+  .poster{aspect-ratio:4/5;padding:22px}
+  .poster-one b{font-size:42px;line-height:.96}
+  .poster-one small{position:relative;z-index:2}
+  .section h2{font-size:43px;line-height:1.02}
+}
+
+/* Desktop readability and spacing corrections */
+@media(min-width:901px){
+  h1,h2,.menu-card h3,.contact-card strong,.poster b{font-family:Manrope,Arial,sans-serif;font-weight:800;letter-spacing:.018em}
+  h1,h2{line-height:.98}
+  .hero{height:auto;min-height:900px}
+  .hero-copy{padding-top:165px;padding-bottom:220px}
+  .hero-actions{margin-top:28px;margin-bottom:0}
+  .vibe{background-image:repeating-radial-gradient(circle at 100% 100%,transparent 0 19px,var(--orange) 20px 38px);background-size:48% 100%;background-position:right center}
+  .vibe{grid-template-columns:minmax(0,1.25fr) minmax(250px,.72fr) minmax(250px,.72fr);overflow:visible}
+  .vibe-copy{position:relative;z-index:1;padding:55px 60px 55px 0}
+  .vibe-copy:before{content:"";position:absolute;z-index:-1;inset:-55px 0 -55px -5vw;background:var(--yellow)}
+  .vibe-copy p:not(.eyebrow){margin:34px 0}
+  .poster{position:relative;z-index:3;width:100%;min-width:0;height:440px;max-height:none;aspect-ratio:auto;transform:none;overflow:hidden}
+  .poster-one{width:88%;height:400px;justify-self:center;padding:32px;display:grid;grid-template-rows:1fr auto auto;justify-items:center;gap:20px;transform:none;text-align:center}
+  .poster-one img{width:54%;max-width:190px;max-height:210px;min-height:0;object-fit:contain;align-self:center}
+  .poster-one b{width:100%;font-size:clamp(24px,2vw,34px);line-height:1.05;transform:none;align-self:end;overflow-wrap:normal;word-break:normal}
+  .poster-one small{display:block;line-height:1.3;align-self:end}
+  .poster-two{width:92%;height:400px;justify-self:center;padding:32px;display:grid;grid-template-rows:auto 1fr auto;gap:20px;transform:none}
+  .poster-two b{font-size:clamp(34px,3vw,52px);line-height:.95;transform:none;align-self:center}
+  .poster-two small{position:static;align-self:end;line-height:1.3}
+}
+
+@media(min-width:561px) and (max-width:900px){
+  .hero{height:auto;min-height:940px}
+  .hero-copy{padding-bottom:280px}
+  .poster{width:100%;min-width:0;height:460px;aspect-ratio:auto;transform:none;overflow:hidden}
+  .poster-one,.poster-two{transform:none}
+  .poster-one{width:88%;height:420px;justify-self:center;display:grid;grid-template-rows:1fr auto auto;justify-items:center;gap:18px;min-height:0;text-align:center}
+  .poster-one img{width:48%;max-height:210px;object-fit:contain}
+  .poster-one b{width:100%;font-size:30px;transform:none;overflow-wrap:normal}
+  .poster-two{width:92%;height:420px;justify-self:center;display:grid;grid-template-rows:auto 1fr auto;gap:18px}
+  .poster-two b{transform:none;align-self:center}
+  .poster-two small{position:static;align-self:end}
+}
+
+/* Keep navigation readable over every part of the hero image */
+.header{background:rgba(255,196,35,.94);border-bottom:2px solid var(--ink)}
+.nav a{color:var(--ink);opacity:1;padding:12px 4px;position:relative}
+.nav a:after{content:"";position:absolute;left:4px;right:4px;bottom:5px;height:2px;background:var(--orange);transform:scaleX(0);transition:transform .2s}
+.nav a:hover:after{transform:scaleX(1)}
